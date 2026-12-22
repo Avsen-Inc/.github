@@ -1,8 +1,8 @@
 <p align="center">
   <a href="https://avsen.ca/">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://avsen.ca/assets/Avsen-White.svg">
-      <img src="https://avsen.ca/assets/Avsen-Primary.svg" alt="Avsen Inc." width="280">
+      <source media="(prefers-color-scheme: dark)" srcset="https://avsen.ca/assets/Avsen-White.svg?v=2">
+      <img src="https://avsen.ca/assets/Avsen-Primary.svg?v=2" alt="Avsen Inc." width="280">
     </picture>
   </a>
 </p>
